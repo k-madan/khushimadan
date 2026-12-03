@@ -1,14 +1,22 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/khushimadan/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio</title>
-    <script type="module" crossorigin src="/khushimadan/assets/index-BYpQS-M7.js"></script>
-    <link rel="stylesheet" crossorigin href="/khushimadan/assets/index-BmvpotQY.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khushi Madan — moved</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="canonical" href="https://k-madan.github.io/portfolio/" />
+  <meta name="robots" content="noindex" />
+  <meta http-equiv="refresh" content="0; url=https://k-madan.github.io/portfolio/" />
+  <script>
+    // keep pages that exist on the new site (#/about, #/resume, #/work); send everything else home
+    var h = location.hash, keep = /^#\/(about|resume|work)(\/|$)/.test(h) ? h : '#/';
+    if (/resume\.pdf$/.test(location.pathname)) keep = '#/resume';
+    location.replace('https://k-madan.github.io/portfolio/' + keep);
+  </script>
+  <style>body{font:16px/1.5 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;color:#1b1b1f}a{color:#2f7fb5}</style>
+</head>
+<body>
+  <p>My portfolio moved to <a href="https://k-madan.github.io/portfolio/">k-madan.github.io/portfolio</a>.</p>
+</body>
 </html>
